@@ -25,7 +25,8 @@ const Navigation = () => {
               whileHover={{ scale: 1.05 }}
               className="text-2xl font-bold text-white tracking-wider flex items-center space-x-2 gap-1"
             >
-              <img src="src/assets/EspoKart logo.png" width={50} /><span className="text-neon-magenta">EspoKart</span>
+              {/* <img src="src/assets/EspoKart logo.png" width={50} /> */}
+              <span className="text-neon-magenta">EspoKart</span>
             </motion.div>
           </Link>
 
